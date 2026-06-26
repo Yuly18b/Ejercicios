@@ -12,3 +12,7 @@ se mejora la salud del corazon
 #instrucciones
 
 salir correr bailar sudar
+
+#consejos
+
+tomar aire lento y suave
