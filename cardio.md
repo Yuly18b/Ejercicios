@@ -9,3 +9,6 @@ ejercicio para sudar hacicendo trote en la cancha
 
 se mejora la salud del corazon
 
+#instrucciones
+
+salir correr bailar sudar
